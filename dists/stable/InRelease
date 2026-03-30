@@ -1,0 +1,37 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: bcon
+Label: bcon
+Suite: stable
+Codename: stable
+Architectures: amd64 arm64
+Components: main
+Description: bcon apt repository
+Date: Mon, 30 Mar 2026 22:12:06 +0000
+MD5Sum:
+ 20294d591a5c3d15adfbcae4ea9a6031 765 main/binary-amd64/Packages
+ 9256bb21cca7c58caf8723ded631498b 536 main/binary-amd64/Packages.gz
+ a8b91192e702000a4ca6e4869bd88fa2 765 main/binary-arm64/Packages
+ 46b44bfb35afce49b0a2b7832c6ad807 536 main/binary-arm64/Packages.gz
+SHA256:
+ 246ffb9b432a8ae5312ebea92103cf41314fd32543a695e4fb93792ed7dd1474 765 main/binary-amd64/Packages
+ 0be1866db550c31c464ea443cdb13bfe46521ef5d1a24de4aa1051f0685778ef 536 main/binary-amd64/Packages.gz
+ 3d2a60ee21a73727de1408859731167d83a1a91c0919ae50a3bcd5556c7acb18 765 main/binary-arm64/Packages
+ 1893737cd18d574a0e66eb3e96b170408fd74d94be86db0ed9dd2d2ae3e0d6de 536 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEF38P8zCqxTq54YJmwUQK89zeK0kFAmnK9TYACgkQwUQK89ze
+K0kMKA/8Dxxyfo2ND79kbbH0stgNfovHmVfo5CIdCaWuun/UOtsm2xHku66olBqb
+dxgD5RP8iyULgodPCfknhaD3g+jt8cEZhZLQ+8mv14vZ4iURvf2ss8t7WLSakxhR
+pY1lbZXK0FHrfGQIjPDcgCmvO4MNXrv8brfXuIeuZL1icmNbTOy4Z4up0OVuM5yF
+ChdevBbEo5lETFKLOZfWKPXjIwMQsQ9ZGOdpmQBsfK5m4Q/hY0nhaDSJ2YulWRtY
+Smu4wAXPIzGWF+g8sde7efKlIu6hTADH8bvweadoRdLdjmtP46EOw4I8P0kAFu0i
+QyAO3uQ1zHlzZ45/VVaMOlWjH5bV49Kuz0rUaYjmlaZoGBh82kSKH3KcrE6O8POu
+6AomlXdOYcNTXNrMk4EjU3IueYjGDqIZ2TV3MKf1Y8KIoqepq8XF8+nJF2ofb40Q
+AgiqQh2phgCVTe76Vlze71z/Ywqlxwcrag/hs0piaedYBK4vRUtNQDqLdpkTHqhO
+I649psQGpzi0ch2c/PdqHnA4V+AsdxdDB4QOr3VexE2LzZifhcPzSvoGk1datvli
+h9k/tEIewFQUGmjcnoitsxu0hUtkpiI28qbfa3gBLrza6dCJnbnz1zxNTMPb7HFX
+tiath//WIJ2yx8kSK2c45CkVon9eU1FsII+ooAWX1ztNquNtpIg=
+=g4ds
+-----END PGP SIGNATURE-----
